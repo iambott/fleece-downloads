@@ -2,4 +2,4 @@
 
 A calm, private browser for Windows, with a lamb who reads pages for you.
 
-[Download Fleece 0.5.0](https://github.com/iambott/fleece-downloads/raw/main/FleeceSetup.exe)
+[Download Fleece 0.6.0](https://github.com/iambott/fleece-downloads/raw/main/FleeceSetup.exe)
