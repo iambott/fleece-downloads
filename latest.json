@@ -1,0 +1,4 @@
+{
+  "release": "{\"version\":\"0.5.0\",\"size\":10122752,\"sha256\":\"b028e372ffe8750184b9f6ad979860263153bcdf7d3b2a8d6bb54205122f213c\",\"notes\":\"Private tabs (Ctrl+Shift+N) that leave nothing behind.\\nEncrypted connections first, no cookies for other sites, and links without tracking.\\nThe shield shows what was blocked and what each site may do. Forget a site with two clicks.\\nReading view that can read aloud, quick commands (Ctrl+Q), whole-page pictures, larger text.\"}",
+  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg1j81uROuXZRSWupxmAdOywofl/\nBdMmespqbbqUTg6sEAAAANZmxlZWNlLXVwZGF0ZQAAAAAAAAAGc2hhNTEyAAAAUwAAAAtz\nc2gtZWQyNTUxOQAAAECtNIdQ9dUCh11dtTadeGHXrknq4RtbKLYmtN+22SRTPCohsudHb3\nH1SPUYgxavXNBdcp9VUlGTsSvJGh0gYQUF\n-----END SSH SIGNATURE-----\n"
+}
