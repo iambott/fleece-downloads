@@ -1,4 +1,4 @@
 {
-  "release": "{\"version\":\"0.9.1\",\"size\":11760128,\"sha256\":\"7fe2292e595a36be1860436a4e7af74cb86f7bfa57e1555df175e1d96c020107\",\"notes\":\"A new, simpler icon for the taskbar and shortcuts: a black and white lamb you can spot right away.\"}",
-  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg1j81uROuXZRSWupxmAdOywofl/\nBdMmespqbbqUTg6sEAAAANZmxlZWNlLXVwZGF0ZQAAAAAAAAAGc2hhNTEyAAAAUwAAAAtz\nc2gtZWQyNTUxOQAAAEAfUGVmmRVzpaHMJVhjR7gxaM26OBQwD2z/qYLp2sX5XOdYzISFAV\nrXc1kQvnKiXst+PtzQcigxfBPgKeoNknkE\n-----END SSH SIGNATURE-----\n"
+  "release": "{\"version\":\"0.9.2\",\"size\":11772416,\"sha256\":\"19ec98a4e54ae37a657af4f34d37c337d366c08b523d2e3520673676d1e0dd6d\",\"notes\":\"The new, simpler icon: a black and white lamb you can spot right away.\\nDragging a tab out leaves nothing empty behind: no extra tab, and a window without tabs closes. A window's only tab takes the window along.\"}",
+  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg1j81uROuXZRSWupxmAdOywofl/\nBdMmespqbbqUTg6sEAAAANZmxlZWNlLXVwZGF0ZQAAAAAAAAAGc2hhNTEyAAAAUwAAAAtz\nc2gtZWQyNTUxOQAAAEBS0/b5zcJIeJCATGVI+xNXxoG36DnDp2gzP5ZiiQVEymdWk7KgDU\n9RUnVWK7LWhnaYduvXC86Xf+aB9Qq4sMoC\n-----END SSH SIGNATURE-----\n"
 }
