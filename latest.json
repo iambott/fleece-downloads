@@ -1,4 +1,4 @@
 {
-  "release": "{\"version\":\"0.9.0\",\"size\":12060160,\"sha256\":\"f154ee06fb7efcdf98cca486f507ba91f3eba61d1161049faa0dc61edda541ed\",\"notes\":\"Drag a tab out of the strip and it opens its own window. Nothing reloads, so videos keep playing. Drop it on another window to join that one.\\nPrivate browsing has its own window now (Ctrl+Shift+N). Close it and nothing is left.\\nCtrl+N opens a new window. All your windows come back after a restart.\"}",
-  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg1j81uROuXZRSWupxmAdOywofl/\nBdMmespqbbqUTg6sEAAAANZmxlZWNlLXVwZGF0ZQAAAAAAAAAGc2hhNTEyAAAAUwAAAAtz\nc2gtZWQyNTUxOQAAAED9mE8fCGTloLfcYEMhDXHJ1LU45qfTSxxgAy9v+2FiTLacDVLvzP\n/+YG5a4zPGd+9Ywnsqy/e1rdlJLmCTEgcI\n-----END SSH SIGNATURE-----\n"
+  "release": "{\"version\":\"0.9.1\",\"size\":11760128,\"sha256\":\"7fe2292e595a36be1860436a4e7af74cb86f7bfa57e1555df175e1d96c020107\",\"notes\":\"A new, simpler icon for the taskbar and shortcuts: a black and white lamb you can spot right away.\"}",
+  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg1j81uROuXZRSWupxmAdOywofl/\nBdMmespqbbqUTg6sEAAAANZmxlZWNlLXVwZGF0ZQAAAAAAAAAGc2hhNTEyAAAAUwAAAAtz\nc2gtZWQyNTUxOQAAAEAfUGVmmRVzpaHMJVhjR7gxaM26OBQwD2z/qYLp2sX5XOdYzISFAV\nrXc1kQvnKiXst+PtzQcigxfBPgKeoNknkE\n-----END SSH SIGNATURE-----\n"
 }
